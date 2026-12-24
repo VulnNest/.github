@@ -4,6 +4,12 @@
 
 We maintain resources that help security testers report their findings clearly and consistently.
 
+## Demo
+
+Try our findings library in your browser: [View the demo](https://YOUR-DEMO-URL)
+
+The demo uses sample data and a pretend GitHub. Please do not enter real tokens, passwords or client information. Changes are saved only in your own browser.
+
 ## What we focus on
 
 - Clear descriptions of vulnerabilities that technical and non-technical readers can follow.
