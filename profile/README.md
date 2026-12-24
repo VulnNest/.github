@@ -6,7 +6,7 @@ We maintain resources that help security testers report their findings clearly a
 
 ## Demo
 
-Try our findings library in your browser: [View the demo](https://YOUR-DEMO-URL)
+Try our findings library in your browser: [View the demo](https://github.com/OnlyVulns/VulnVault-Demo)
 
 The demo uses sample data and a pretend GitHub. Please do not enter real tokens, passwords or client information. Changes are saved only in your own browser.
 
