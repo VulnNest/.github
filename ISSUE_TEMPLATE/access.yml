@@ -1,0 +1,10 @@
+name: Access request
+description: Ask to join. This request is public.
+title: "Access request"
+body:
+  - type: textarea
+    attributes:
+      label: Why would you like access?
+      description: No emails, client names or sensitive details.
+    validations:
+      required: true
