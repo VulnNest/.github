@@ -1,4 +1,4 @@
-
+<img width="1792" height="571" alt="image" src="https://github.com/user-attachments/assets/9cbe9040-367a-4762-a112-c8e06b393461" />
 
 # Security research and reporting
 
