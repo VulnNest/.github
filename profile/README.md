@@ -27,4 +27,4 @@ We treat client confidentiality as essential. Client information does not belong
 
 ## Access
 
-Our repositories are private and access is by invitation only.
+Our repositories are private and access is by invitation only. To ask to join, [open an access request](https://github.com/OnlyVulns/access-requests/issues/new?template=access.yml). Requests are public and reviewed periodically.
