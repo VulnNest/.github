@@ -1,4 +1,5 @@
 name: Access request
+labels: ["access"]
 description: Ask to join. This request is public.
 title: "Access request"
 body:
